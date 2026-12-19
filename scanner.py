@@ -93,8 +93,7 @@ def send_telegram_results(text, target_user_id):
     if target_user_id not in ["AUTO_SCAN", "AUTO_SCAN_ALL"]:
         destinations.append(target_user_id)
     
-    if target_user_id == "AUTO_SCAN_ALL" or target_user_id not in ["AUTO_SCAN", "AUTO_SCAN_ALL"]:
-        destinations.append(CHANNEL_ID)
+    # نتیجه اسکن به کانال ارسال نمی‌شود
 
     for chat_id in destinations:
         try:
